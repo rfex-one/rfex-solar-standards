@@ -1,0 +1,46 @@
+{
+  "schema": "rfex.cleanenergy.standard.v1",
+  "country_iso2": "MM",
+  "country_name": "Myanmar",
+  "copyright_advisory": "Advisory reference metadata only (public clause identifiers & editable defaults). Licensed Myanmar engineers must verify designs against official MNBC 2020 and local YCDC/MCDC/MOEP requirements.",
+  "authorities": ["MNBC Committee", "MOEP", "YCDC / YESC", "MCDC / MESC"],
+  "supported_technologies": ["solar_pv", "bess", "wind", "small_hydro", "hybrid_microgrid"],
+  "electrical": {
+    "standard_ref": "MNBC 2020 Part 5B (5B.5.5, 5B.6.2, 5B.10.8) / IEC 60364-7-712",
+    "grid_voltage_v": 400,
+    "grid_freq_hz": 50,
+    "max_total_vdrop_pct": 4.0,
+    "earthing_system": "TT / TN-S + External Lightning Protection (IEC 62305)",
+    "rapid_shutdown_required": true
+  },
+  "fire_safety": {
+    "standard_ref": "MNBC 2020 Part 5F (Rooftop Firefighter Access & Fire Setbacks)",
+    "perimeter_setback_m": 1.2,
+    "walkway_width_m": 1.0,
+    "max_array_block_m": 36.0,
+    "fireman_switch_required": true
+  },
+  "structural": {
+    "standard_ref": "MNBC Part 3 Structural + Post-EQ2025 Sagaing Fault Safety Quarantine",
+    "max_pv_dead_load_kg_m2": 18.0,
+    "design_wind_speed_ms": 38.0,
+    "seismic_check_required": true
+  },
+  "working_at_height_safety": {
+    "standard_ref": "MNBC Part 5F Rooftop Access & EN 795 / OSHA Fall-Arrest Best Practice",
+    "cat_ladder_trigger_height_m": 3.0,
+    "walkway_min_width_m": 0.6,
+    "lifeline_anchor_spacing_m": 10.0,
+    "guardrail_height_m": 1.1
+  },
+  "sld_stages": [
+    "PV Array / Small Wind Turbine Input",
+    "DC Isolator + Type I/II DC SPD",
+    "Hybrid Inverter + LFP BESS Bank",
+    "ATS / Diesel Generator Synchronization Bus",
+    "AC MCCB + Surge Protection",
+    "Revenue Meter (Class 0.2S/0.5S for dMRV)",
+    "Facility Main Distribution Board / Microgrid"
+  ],
+  "notes": "Includes Post-March-2025 Sagaing Fault structural inspection requirement for Mandalay/Sagaing/Nay Pyi Taw roofs and diesel-hybrid microgrid protection stages."
+}

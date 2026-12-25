@@ -1,0 +1,44 @@
+{
+  "schema": "rfex.cleanenergy.standard.v1",
+  "country_iso2": "VN",
+  "country_name": "Vietnam",
+  "copyright_advisory": "Advisory reference metadata only (public clause identifiers & editable defaults). Licensed engineers must verify designs against official TCVN, QCVN 06 PCCC, and EVN circulars.",
+  "authorities": ["MOIT (Decree 135/2024 & 58/2025)", "EVN", "PCCC Fire Police"],
+  "supported_technologies": ["solar_pv", "bess", "wind", "small_hydro", "hybrid_microgrid"],
+  "electrical": {
+    "standard_ref": "TCVN 7447 / EVN Self-Consumption Rooftop Solar Technical Specs",
+    "grid_voltage_v": 380,
+    "grid_freq_hz": 50,
+    "max_total_vdrop_pct": 3.5,
+    "earthing_system": "TT / TN-S",
+    "rapid_shutdown_required": true
+  },
+  "fire_safety": {
+    "standard_ref": "QCVN 06 / PCCC Rooftop Solar Fire Prevention Circular",
+    "perimeter_setback_m": 1.2,
+    "walkway_width_m": 1.0,
+    "max_array_block_m": 36.0,
+    "fireman_switch_required": true
+  },
+  "structural": {
+    "standard_ref": "TCVN 2737 Typhoon Wind Load & Structural Assessment",
+    "max_pv_dead_load_kg_m2": 18.0,
+    "design_wind_speed_ms": 45.0,
+    "seismic_check_required": false
+  },
+  "working_at_height_safety": {
+    "standard_ref": "QCVN 18 Safety in Construction / EN 795 Lifeline Best Practice",
+    "cat_ladder_trigger_height_m": 2.0,
+    "walkway_min_width_m": 0.6,
+    "lifeline_anchor_spacing_m": 10.0,
+    "guardrail_height_m": 1.1
+  },
+  "sld_stages": [
+    "PV Array Strings",
+    "DC Combiner + SPD",
+    "Grid-Tie / Hybrid Inverter + Zero-Export Controller",
+    "PCCC Emergency AC/DC Disconnect",
+    "AC MCCB + Revenue Meter",
+    "Factory MSB"
+  ]
+}

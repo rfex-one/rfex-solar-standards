@@ -1,0 +1,44 @@
+{
+  "schema": "rfex.cleanenergy.standard.v1",
+  "country_iso2": "UK",
+  "country_name": "United Kingdom",
+  "copyright_advisory": "Advisory reference metadata only (public clause identifiers & editable defaults). Licensed engineers must verify calculations against their official purchased BS 7671 / MCS / HSE codes.",
+  "authorities": ["BSI (BS 7671)", "ENA (G98 / G99)", "MCS (MCS 012)", "HSE (Work at Height Regs 2005)"],
+  "supported_technologies": ["solar_pv", "bess", "wind", "small_hydro", "hybrid_microgrid"],
+  "electrical": {
+    "standard_ref": "BS 7671 (18th Ed. Section 712) / ENA G98-G99",
+    "grid_voltage_v": 400,
+    "grid_freq_hz": 50,
+    "max_total_vdrop_pct": 3.0,
+    "earthing_system": "TN-S / TN-C-S (PME) / TT",
+    "rapid_shutdown_required": false
+  },
+  "fire_safety": {
+    "standard_ref": "RISCAuthority RC62 / Approved Document B",
+    "perimeter_setback_m": 1.0,
+    "walkway_width_m": 1.0,
+    "max_array_block_m": 40.0,
+    "fireman_switch_required": true
+  },
+  "structural": {
+    "standard_ref": "BS EN 1991-1-4 (UK National Annex) / MCS 012",
+    "max_pv_dead_load_kg_m2": 20.0,
+    "design_wind_speed_ms": 26.0,
+    "seismic_check_required": false
+  },
+  "working_at_height_safety": {
+    "standard_ref": "HSE Work at Height Regulations 2005 / BS EN 795 / BS 4211 Cat Ladders",
+    "cat_ladder_trigger_height_m": 3.0,
+    "walkway_min_width_m": 0.6,
+    "lifeline_anchor_spacing_m": 10.0,
+    "guardrail_height_m": 1.1
+  },
+  "sld_stages": [
+    "PV Array / Small Wind Input",
+    "DC Isolator + Type II SPD",
+    "G98/G99 Compliant Inverter + BESS",
+    "AC Rotary Isolator + Generation Meter",
+    "RCCB / RCBO Protection",
+    "Distribution Board / DNO Cut-Out"
+  ]
+}

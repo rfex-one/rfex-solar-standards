@@ -1,0 +1,44 @@
+{
+  "schema": "rfex.cleanenergy.standard.v1",
+  "country_iso2": "US",
+  "country_name": "United States",
+  "copyright_advisory": "Advisory reference metadata only (public clause identifiers & editable defaults). Licensed PEs must verify designs against their official purchased NFPA 70 (NEC), IFC, ASCE 7, and OSHA codes.",
+  "authorities": ["NFPA (NEC 690 / 705)", "ICC (IFC / IBC)", "ASCE 7", "OSHA 1926 Subpart M"],
+  "supported_technologies": ["solar_pv", "bess", "wind", "small_hydro", "hybrid_microgrid"],
+  "electrical": {
+    "standard_ref": "NFPA 70 NEC Article 690 & 705 / IEEE 1547",
+    "grid_voltage_v": 480,
+    "grid_freq_hz": 60,
+    "max_total_vdrop_pct": 3.0,
+    "earthing_system": "Equipment Grounding Conductor (EGC) + Rapid Shutdown (690.12)",
+    "rapid_shutdown_required": true
+  },
+  "fire_safety": {
+    "standard_ref": "IFC Section 1205 Rooftop Access & Pathways",
+    "perimeter_setback_m": 1.8,
+    "walkway_width_m": 1.2,
+    "max_array_block_m": 45.0,
+    "fireman_switch_required": true
+  },
+  "structural": {
+    "standard_ref": "ASCE 7 Wind & Seismic Loads / IBC",
+    "max_pv_dead_load_kg_m2": 24.0,
+    "design_wind_speed_ms": 42.0,
+    "seismic_check_required": true
+  },
+  "working_at_height_safety": {
+    "standard_ref": "OSHA 1926.501 Fall Protection / OSHA 1910.23 Fixed Ladders",
+    "cat_ladder_trigger_height_m": 3.0,
+    "walkway_min_width_m": 0.9,
+    "lifeline_anchor_spacing_m": 9.0,
+    "guardrail_height_m": 1.07
+  },
+  "sld_stages": [
+    "PV Array with NEC 690.12 Rapid Shutdown",
+    "DC Combiner + Surge Protection",
+    "UL 1741 SA/SB Inverter + BESS",
+    "AC Utility Visible Lockable Disconnect",
+    "Production Meter + Backfed Breaker (NEC 705.12)",
+    "Utility Service Panel"
+  ]
+}

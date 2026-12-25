@@ -1,0 +1,44 @@
+{
+  "schema": "rfex.cleanenergy.standard.v1",
+  "country_iso2": "AU",
+  "country_name": "Australia & New Zealand",
+  "copyright_advisory": "Advisory reference metadata only (public clause identifiers & editable defaults). Licensed RPEQ / CEC designers must verify calculations against their official purchased AS/NZS standards.",
+  "authorities": ["Standards Australia (AS/NZS 5033 / 4777 / 3000)", "CEC / SAA", "Safe Work Australia"],
+  "supported_technologies": ["solar_pv", "bess", "wind", "hybrid_microgrid"],
+  "electrical": {
+    "standard_ref": "AS/NZS 5033 / AS/NZS 4777.2 / AS/NZS 3000",
+    "grid_voltage_v": 400,
+    "grid_freq_hz": 50,
+    "max_total_vdrop_pct": 3.0,
+    "earthing_system": "MEN (Multiple Earthed Neutral)",
+    "rapid_shutdown_required": false
+  },
+  "fire_safety": {
+    "standard_ref": "AS/NZS 5033 DC Isolation & Roof Signage",
+    "perimeter_setback_m": 1.0,
+    "walkway_width_m": 1.0,
+    "max_array_block_m": 40.0,
+    "fireman_switch_required": true
+  },
+  "structural": {
+    "standard_ref": "AS/NZS 1170.2 Wind Actions (Regions A–D Cyclone Check)",
+    "max_pv_dead_load_kg_m2": 20.0,
+    "design_wind_speed_ms": 45.0,
+    "seismic_check_required": false
+  },
+  "working_at_height_safety": {
+    "standard_ref": "AS 1657 Fixed Walkways, Ladders & Guardrails / AS/NZS 1891 Fall-Arrest",
+    "cat_ladder_trigger_height_m": 3.0,
+    "walkway_min_width_m": 0.6,
+    "lifeline_anchor_spacing_m": 10.0,
+    "guardrail_height_m": 1.0
+  },
+  "sld_stages": [
+    "PV Array Strings (AS/NZS 5033)",
+    "DC Isolator / Load-Break Disconnection + SPD",
+    "AS/NZS 4777.2 Inverter + AS/NZS 5139 BESS",
+    "AC Main Switch (Inverter Supply)",
+    "Bi-Directional Revenue Meter",
+    "Main Switchboard (MEN Link)"
+  ]
+}

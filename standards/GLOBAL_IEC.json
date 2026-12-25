@@ -1,0 +1,45 @@
+{
+  "schema": "rfex.cleanenergy.standard.v1",
+  "country_iso2": "GLOBAL",
+  "country_name": "Global IEC / International Baseline",
+  "copyright_advisory": "Advisory reference metadata only (public clause identifiers & editable defaults). Licensed engineers must verify designs against their official purchased IEC/ISO/national Codes of Practice.",
+  "authorities": ["IEC TC 82 (Solar PV)", "IEC TC 88 (Wind Energy)", "IEC TC 120 (BESS)"],
+  "supported_technologies": ["solar_pv", "bess", "wind", "small_hydro", "biomass", "hybrid_microgrid"],
+  "electrical": {
+    "standard_ref": "IEC 62548 / IEC 60364-7-712 / IEC 61400 (Wind) / IEEE 1547",
+    "grid_voltage_v": 400,
+    "grid_freq_hz": 50,
+    "max_total_vdrop_pct": 3.0,
+    "earthing_system": "TN-S / TT",
+    "rapid_shutdown_required": true
+  },
+  "fire_safety": {
+    "standard_ref": "IEC 62548 / IFC Rooftop Setback Best Practice",
+    "perimeter_setback_m": 1.0,
+    "walkway_width_m": 1.0,
+    "max_array_block_m": 40.0,
+    "fireman_switch_required": true
+  },
+  "structural": {
+    "standard_ref": "ISO 4354 / Eurocode 1 / ASCE 7 Baseline",
+    "max_pv_dead_load_kg_m2": 20.0,
+    "design_wind_speed_ms": 35.0,
+    "seismic_check_required": false
+  },
+  "working_at_height_safety": {
+    "standard_ref": "EN 795 / ISO 14122-4 / OSHA 1926 Fall Protection Baseline",
+    "cat_ladder_trigger_height_m": 3.0,
+    "walkway_min_width_m": 0.6,
+    "lifeline_anchor_spacing_m": 10.0,
+    "guardrail_height_m": 1.1
+  },
+  "sld_stages": [
+    "Clean-Energy Generation Array (Solar PV / Wind / Small Hydro)",
+    "DC / Turbine Protection & SPD",
+    "Power Conversion System (Inverter + BESS)",
+    "Emergency Disconnect Switch",
+    "AC Protection (MCCB / RCD)",
+    "IEC 62053-22 Class 0.2S Revenue Meter (dMRV Ready)",
+    "Point of Common Coupling (PCC)"
+  ]
+}

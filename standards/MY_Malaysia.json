@@ -1,0 +1,44 @@
+{
+  "schema": "rfex.cleanenergy.standard.v1",
+  "country_iso2": "MY",
+  "country_name": "Malaysia",
+  "copyright_advisory": "Advisory reference metadata only (public clause identifiers & editable defaults). Verify designs against official MS 1837, Suruhanjaya Tenaga, BOMBA, and DOSH WAH guidelines.",
+  "authorities": ["SEDA Malaysia (NEM 3.0)", "Suruhanjaya Tenaga (ST)", "TNB", "BOMBA"],
+  "supported_technologies": ["solar_pv", "bess", "small_hydro", "biomass", "hybrid_microgrid"],
+  "electrical": {
+    "standard_ref": "MS 1837 / MS IEC 60364 / ST Grid-Connected PV Guidelines",
+    "grid_voltage_v": 400,
+    "grid_freq_hz": 50,
+    "max_total_vdrop_pct": 3.0,
+    "earthing_system": "TN-S / TT",
+    "rapid_shutdown_required": true
+  },
+  "fire_safety": {
+    "standard_ref": "BOMBA UBBL Rooftop Solar Fire Access Guidelines",
+    "perimeter_setback_m": 1.2,
+    "walkway_width_m": 1.0,
+    "max_array_block_m": 40.0,
+    "fireman_switch_required": true
+  },
+  "structural": {
+    "standard_ref": "MS 1553 Wind Loads & PE Roof Structural Check",
+    "max_pv_dead_load_kg_m2": 20.0,
+    "design_wind_speed_ms": 33.5,
+    "seismic_check_required": false
+  },
+  "working_at_height_safety": {
+    "standard_ref": "DOSH Guidelines for Prevention of Falls at Workplaces / EN 795",
+    "cat_ladder_trigger_height_m": 3.0,
+    "walkway_min_width_m": 0.6,
+    "lifeline_anchor_spacing_m": 10.0,
+    "guardrail_height_m": 1.1
+  },
+  "sld_stages": [
+    "PV Strings",
+    "DC Isolator + SPD",
+    "Grid-Connected Inverter",
+    "AC Isolator + Protection Relay",
+    "NEM Bi-Directional Meter (TNB)",
+    "Main Switchboard"
+  ]
+}

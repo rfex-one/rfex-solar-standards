@@ -1,0 +1,44 @@
+{
+  "schema": "rfex.cleanenergy.standard.v1",
+  "country_iso2": "JP",
+  "country_name": "Japan",
+  "copyright_advisory": "Advisory reference metadata only (public clause identifiers & editable defaults). Licensed Kenchikushi / Electrical Chief Engineers must verify designs against official JIS C 8955 & METI standards.",
+  "authorities": ["METI (Electrical Technical Standards)", "JISC (JIS C 8955)", "MLIT (Building Standards Act)"],
+  "supported_technologies": ["solar_pv", "bess", "wind", "small_hydro", "hybrid_microgrid"],
+  "electrical": {
+    "standard_ref": "METI Technical Standards for Electrical Equipment / JET",
+    "grid_voltage_v": 200,
+    "grid_freq_hz": 50,
+    "max_total_vdrop_pct": 3.0,
+    "earthing_system": "Type D / Type C Grounding (<= 100 ohm / 10 ohm)",
+    "rapid_shutdown_required": false
+  },
+  "fire_safety": {
+    "standard_ref": "Fire Defense Agency Rooftop PV Guidelines",
+    "perimeter_setback_m": 1.2,
+    "walkway_width_m": 1.0,
+    "max_array_block_m": 35.0,
+    "fireman_switch_required": true
+  },
+  "structural": {
+    "standard_ref": "JIS C 8955 (2017) Wind, Snow & Seismic Design Guide",
+    "max_pv_dead_load_kg_m2": 20.0,
+    "design_wind_speed_ms": 38.0,
+    "seismic_check_required": true
+  },
+  "working_at_height_safety": {
+    "standard_ref": "Industrial Safety & Health Act (Fall Arrest >= 2m) / JIS Walkways",
+    "cat_ladder_trigger_height_m": 2.0,
+    "walkway_min_width_m": 0.6,
+    "lifeline_anchor_spacing_m": 8.0,
+    "guardrail_height_m": 1.1
+  },
+  "sld_stages": [
+    "PV Array Strings",
+    "DC Junction Box + Blocking/SPD",
+    "JET-Certified PCS (Power Conditioning System) + BESS",
+    "AC Breaker + Reverse Power / FRT Relay",
+    "Utility Smart Meter",
+    "Cubicle / Main Switchboard"
+  ]
+}

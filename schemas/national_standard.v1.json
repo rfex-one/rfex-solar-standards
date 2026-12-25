@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://solar.rfex.app/schemas/national_standard.v1.json",
+  "title": "RFeX Clean-Energy National Engineering Reference Metadata Pack (Copyright-Safe)",
+  "type": "object",
+  "required": [
+    "schema",
+    "country_iso2",
+    "country_name",
+    "copyright_advisory",
+    "authorities",
+    "supported_technologies",
+    "electrical",
+    "fire_safety",
+    "structural",
+    "working_at_height_safety",
+    "sld_stages"
+  ],
+  "properties": {
+    "schema": { "const": "rfex.cleanenergy.standard.v1" },
+    "country_iso2": { "type": "string", "minLength": 2, "maxLength": 6 },
+    "country_name": { "type": "string" },
+    "copyright_advisory": { "type": "string", "minLength": 20 },
+    "authorities": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+    "supported_technologies": {
+      "type": "array",
+      "items": { "enum": ["solar_pv", "bess", "wind", "small_hydro", "biomass", "hybrid_microgrid"] },
+      "minItems": 1
+    },
+    "electrical": {
+      "type": "object",
+      "required": ["standard_ref", "grid_voltage_v", "grid_freq_hz", "max_total_vdrop_pct", "earthing_system", "rapid_shutdown_required"]
+    },
+    "fire_safety": {
+      "type": "object",
+      "required": ["standard_ref", "perimeter_setback_m", "walkway_width_m", "max_array_block_m", "fireman_switch_required"]
+    },
+    "structural": {
+      "type": "object",
+      "required": ["standard_ref", "max_pv_dead_load_kg_m2", "design_wind_speed_ms", "seismic_check_required"]
+    },
+    "working_at_height_safety": {
+      "type": "object",
+      "required": ["standard_ref", "cat_ladder_trigger_height_m", "walkway_min_width_m", "lifeline_anchor_spacing_m", "guardrail_height_m"]
+    },
+    "sld_stages": { "type": "array", "items": { "type": "string" }, "minItems": 4 }
+  }
+}

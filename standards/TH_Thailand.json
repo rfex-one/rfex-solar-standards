@@ -1,0 +1,44 @@
+{
+  "schema": "rfex.cleanenergy.standard.v1",
+  "country_iso2": "TH",
+  "country_name": "Thailand",
+  "copyright_advisory": "Advisory reference metadata only (public clause identifiers & editable defaults). Licensed Thai engineers must verify designs against official EIT, MEA/PEA, and DPT codes.",
+  "authorities": ["EIT (Engineering Institute of Thailand)", "ERC", "MEA / PEA"],
+  "supported_technologies": ["solar_pv", "bess", "wind", "biomass", "hybrid_microgrid"],
+  "electrical": {
+    "standard_ref": "EIT Solar PV Installation Standard 2022 / MEA & PEA Grid Code",
+    "grid_voltage_v": 400,
+    "grid_freq_hz": 50,
+    "max_total_vdrop_pct": 3.0,
+    "earthing_system": "TN-C-S / TT",
+    "rapid_shutdown_required": true
+  },
+  "fire_safety": {
+    "standard_ref": "EIT Rapid Shutdown & Rooftop Access Setback",
+    "perimeter_setback_m": 1.0,
+    "walkway_width_m": 0.9,
+    "max_array_block_m": 40.0,
+    "fireman_switch_required": true
+  },
+  "structural": {
+    "standard_ref": "DPT 1311 / BMA Structural Wind & Roof Load Check",
+    "max_pv_dead_load_kg_m2": 20.0,
+    "design_wind_speed_ms": 35.0,
+    "seismic_check_required": false
+  },
+  "working_at_height_safety": {
+    "standard_ref": "Ministerial Regulation on Working at Height / EN 795 Lifeline",
+    "cat_ladder_trigger_height_m": 2.0,
+    "walkway_min_width_m": 0.6,
+    "lifeline_anchor_spacing_m": 10.0,
+    "guardrail_height_m": 1.1
+  },
+  "sld_stages": [
+    "PV Array with Rapid Shutdown",
+    "DC Isolator + SPD",
+    "Inverter (Zero-Export / Grid-Tie)",
+    "AC Breaker + Zero-Export CT",
+    "MEA / PEA Revenue Meter",
+    "MDB"
+  ]
+}

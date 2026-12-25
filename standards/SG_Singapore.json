@@ -1,0 +1,46 @@
+{
+  "schema": "rfex.cleanenergy.standard.v1",
+  "country_iso2": "SG",
+  "country_name": "Singapore",
+  "copyright_advisory": "Advisory reference metadata only (public clause identifiers & editable defaults). Licensed PE/LEWs must verify designs against their official purchased SS 638, SCDF Fire Code, BCA, and MOM WSH standards.",
+  "authorities": ["EMA (Energy Market Authority)", "SP Group", "SCDF (Fire Safety)", "BCA (Structural)", "MOM WSH"],
+  "supported_technologies": ["solar_pv", "bess", "hybrid_microgrid"],
+  "electrical": {
+    "standard_ref": "SS 638 (CP 5) / EMA Solar PV Handbook / IEC 62548",
+    "grid_voltage_v": 400,
+    "grid_freq_hz": 50,
+    "max_total_vdrop_pct": 3.0,
+    "earthing_system": "TN-S / TT with Type I+II SPD",
+    "rapid_shutdown_required": true
+  },
+  "fire_safety": {
+    "standard_ref": "SCDF Fire Code Clause 10.2 & 10.3 (Rooftop Solar PV)",
+    "perimeter_setback_m": 1.5,
+    "walkway_width_m": 1.2,
+    "max_array_block_m": 40.0,
+    "fireman_switch_required": true
+  },
+  "structural": {
+    "standard_ref": "BCA Structural PE Endorsement / SS EN 1991-1-4",
+    "max_pv_dead_load_kg_m2": 20.0,
+    "design_wind_speed_ms": 20.0,
+    "seismic_check_required": false
+  },
+  "working_at_height_safety": {
+    "standard_ref": "MOM WSH (Work at Heights) Regs / SS 570 Personal Protective Equipment / SS 528",
+    "cat_ladder_trigger_height_m": 3.0,
+    "walkway_min_width_m": 0.6,
+    "lifeline_anchor_spacing_m": 10.0,
+    "guardrail_height_m": 1.1
+  },
+  "sld_stages": [
+    "PV Array Strings (1000/1500V DC)",
+    "DC Isolator + Type II DC SPD",
+    "Grid-Tie / Hybrid Inverter (Anti-Islanding)",
+    "Emergency Fireman Isolation Switch (SCDF)",
+    "AC MCCB + Type B RCD",
+    "SP Group Bi-Directional Revenue Meter (Class 0.2S)",
+    "MSB / Grid Interconnection"
+  ],
+  "notes": "Community-maintained advisory baseline for Singapore C&I rooftop PV & BESS submissions; verify final PE/LEW sign-off against current EMA/SCDF/BCA circulars."
+}

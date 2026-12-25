@@ -1,0 +1,44 @@
+{
+  "schema": "rfex.cleanenergy.standard.v1",
+  "country_iso2": "EU",
+  "country_name": "European Union (Eurocode / IEC)",
+  "copyright_advisory": "Advisory reference metadata only (public clause identifiers & editable defaults). Licensed engineers must verify designs against their official national EN / Eurocode National Annex editions.",
+  "authorities": ["CENELEC (EN / IEC)", "CEN (Eurocode 1 EN 1991-1-4)", "National Grid Codes (RfG)"],
+  "supported_technologies": ["solar_pv", "bess", "wind", "small_hydro", "biomass", "hybrid_microgrid"],
+  "electrical": {
+    "standard_ref": "HD 60364-7-712 / IEC 62548 / EN 50549",
+    "grid_voltage_v": 400,
+    "grid_freq_hz": 50,
+    "max_total_vdrop_pct": 3.0,
+    "earthing_system": "TN-S / TT + IEC 62305 Lightning Protection",
+    "rapid_shutdown_required": false
+  },
+  "fire_safety": {
+    "standard_ref": "National Fire Code / EN 50618 DC Cable & Firefighter Switch",
+    "perimeter_setback_m": 1.2,
+    "walkway_width_m": 1.0,
+    "max_array_block_m": 40.0,
+    "fireman_switch_required": true
+  },
+  "structural": {
+    "standard_ref": "EN 1991-1-4 (Wind) & EN 1991-1-3 (Snow)",
+    "max_pv_dead_load_kg_m2": 22.0,
+    "design_wind_speed_ms": 28.0,
+    "seismic_check_required": false
+  },
+  "working_at_height_safety": {
+    "standard_ref": "EN 795 Anchor Devices / EN ISO 14122-4 Fixed Ladders & Guardrails",
+    "cat_ladder_trigger_height_m": 3.0,
+    "walkway_min_width_m": 0.6,
+    "lifeline_anchor_spacing_m": 10.0,
+    "guardrail_height_m": 1.1
+  },
+  "sld_stages": [
+    "PV Strings / Clean Generation",
+    "DC Isolator + Type I/II SPD",
+    "EN 50549 Inverter + BESS",
+    "Firefighter DC/AC Disconnect",
+    "AC MCCB + RCD + Bidirectional Smart Meter",
+    "Low-Voltage Main Switchboard"
+  ]
+}
